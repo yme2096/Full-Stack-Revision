@@ -1,0 +1,55 @@
+/*
+.card {
+  width: 200px;
+  padding: 2px;
+
+  border: 2px solid black;
+
+  transition: 0.5s;
+}
+
+.card:hover {
+  transform: scale(1.1);
+
+  box-shadow: 5px 5px 10px gray;
+}
+  */
+  #box1{
+    width:100px;
+    height:100px;
+    background:green;
+    transition: width 2s ease-in 0.5s;
+  }
+  #box1:hover
+  {
+    width:600px;
+}
+#box2
+{
+    width:100px;
+    height:100px;
+    background:red;
+    transform: rotate(90);
+    transform: translate(200px,200px);
+}
+#box3
+{
+    width:100px;
+    height:100px;
+    background:lightblue;
+    transform: skewX(20deg);
+}
+#box4{
+    width:100px;
+    height:100px;
+    background:lightgreen;
+    box-shadow: 2px 2px 5px green;
+}
+#myPic{
+    width:200px;
+    height:200px;
+    background:pink;
+    background-image: url(id.jpg);
+    background-size: cover;
+opacity: 50%;
+}
