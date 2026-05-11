@@ -1,0 +1,22 @@
+.red {
+  width: 100px;
+  height: 100px;
+  background: red;
+  
+}
+
+.blue {
+  width: 100px;
+  height: 100px;
+  background: blue;
+
+  margin-top: -50px;
+}
+.red {
+  position: relative;
+  z-index: 999;
+}
+.blue {
+  position: relative;
+  z-index: 10;
+}
